@@ -7,7 +7,7 @@ There are four tabs: **Week**, **Today** (rate meals 1–10 and leave feedback),
 
 **Ratings:** a meal can be rated once it starts being served. Ratings for each day's meals stay open until 11:00 AM the next day, when the next lunch starts. Both the app and the backend enforce this.
 
-**Late plates:** brothers check the meals they'll miss and enter the name for the plate. Requests close 2 hours before each meal: lunch (11:00–12:30) closes at 9:00 AM and dinner (5:00–6:30) closes at 3:00 PM, Eastern time. The app and the Google Sheet backend both enforce the cutoff. Brothers can cancel up until the cutoff.
+**Late plates:** brothers check the meals they'll miss and enter the name for the plate. Requests close when each meal starts: lunch at 11:00 AM and dinner at 5:00 PM, Eastern time. The app and the Google Sheet backend both enforce the cutoff. Brothers can cancel up until the cutoff.
 Ratings and requests collect in a Google Sheet. Each week Jake asks Claude, in the "App for Chef's Menu" project, for the feedback report to send to Chef's Menu.
 
 ## Files

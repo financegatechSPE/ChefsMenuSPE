@@ -318,7 +318,7 @@
   <!-- LATE PLATES -->
   <section class="view" id="view-late">
     <h2 class="section">Late Plates</h2>
-    <p class="lead">Can’t make a meal? Pick the ones you need saved. Requests close <b>2 hours before</b> each meal: lunch (11:00–12:30) by <b>9:00 AM</b>, dinner (5:00–6:30) by <b>3:00 PM</b>.</p>
+    <p class="lead">Can’t make a meal? Pick the ones you need saved. Requests close when each meal starts: lunch (11:00–12:30) by <b>11:00 AM</b>, dinner (5:00–6:30) by <b>5:00 PM</b>.</p>
     <div class="lp-name">
       <label for="lpName">YOUR NAME (goes on the plate)</label>
       <input type="text" id="lpName" placeholder="First & last name" autocomplete="name">
@@ -435,7 +435,7 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 // All meal times are Georgia Tech (Eastern) time, whatever time zone the phone is in.
 const MEAL_TIMES = { lunch:{start:11*60, end:12*60+30, label:"11:00 AM – 12:30 PM", short:"11–12:30"}, dinner:{start:17*60, end:18*60+30, label:"5:00 – 6:30 PM", short:"5–6:30"} };
-const LATE_CUTOFF_HOURS = 2;
+const LATE_CUTOFF_HOURS = 0;   // late plates close when the meal starts (lunch 11 AM, dinner 5 PM)
 function nowET(){
   const p = Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"})
     .formatToParts(new Date()).map(x=>[x.type,x.value]));
