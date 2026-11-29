@@ -1,71 +1,71 @@
 {
-  "week": 13,
+  "week": 15,
   "term": "Fall 2026",
-  "weekOf": "2026-11-16",
+  "weekOf": "2026-11-30",
   "days": [
     {
       "day": "Monday",
-      "date": "2026-11-16",
+      "date": "2026-11-30",
       "lunch": {
-        "title": "Chicken Phillys",
-        "desc": "With grilled onions & peppers",
-        "sides": ["Crinkle Cut Fries & Garlic Aioli"]
+        "title": "Buffalo Chicken Wrap",
+        "desc": "Crispy chicken, buffalo sauce, ranch, cheese & lettuce in a flour tortilla",
+        "sides": ["Seasoned Fries"]
       },
       "dinner": {
-        "title": "SigEp Friendsgiving Potluck",
-        "desc": "Potluck dinner at 7 PM: glazed ham, mashed potatoes, green bean casserole & dinner rolls",
-        "sides": []
+        "title": "Chicken Marsala",
+        "desc": "Chicken cutlets in Marsala wine sauce w/ mushrooms & parsley",
+        "sides": ["Creamy Parmesan Risotto", "Sautéed Broccoli", "Dinner Rolls"]
       }
     },
     {
       "day": "Tuesday",
-      "date": "2026-11-17",
+      "date": "2026-12-01",
       "lunch": {
-        "title": "Shrimp Spring Roll Bowls",
-        "desc": "Sautéed shrimp & chicken, napa, carrots & onions w/ fresh mint & cucumbers, crispy wonton strips, vermicelli noodles & Thai spring roll sauce",
-        "sides": []
+        "title": "Baja Fish Tacos",
+        "desc": "Blackened or fried tilapia w/ cabbage, salsa verde & chipotle sauce",
+        "sides": ["Spanish Rice & Beans"]
       },
       "dinner": {
-        "title": "Chipotle Chicken Fajitas",
-        "desc": "Grilled & sliced chipotle-marinated chicken w/ peppers & onions",
-        "sides": ["Yellow Rice & Beans", "Soft Flour Tortillas", "Sour Cream & Salsa"]
+        "title": "Peruvian Chicken w/ Green Sauce",
+        "desc": "Marinated in soy & brown sugar. Green sauce w/ sour cream, jalapeño, cilantro & lime juice",
+        "sides": ["Roasted Red Potatoes", "Chopped Super Salad w/ Greens, Carrots & Purple Cabbage"]
       }
     },
     {
       "day": "Wednesday",
-      "date": "2026-11-18",
+      "date": "2026-12-02",
       "lunch": {
-        "title": "BBQ Pork Sandwiches",
-        "desc": "Slow-braised pulled pork on grilled Texas toast w/ smokehouse barbecue sauce & pickles",
-        "sides": ["Baked Beans & Coleslaw"]
+        "title": "Chicken Salad Ciabatta Sandwiches",
+        "desc": "Poached chicken breast w/ fresh vegetables & creamy dressing, w/ lettuce & tomato",
+        "sides": ["Kettle Chips & Sliced Oranges"]
       },
       "dinner": {
-        "title": "Beef Bulgogi Bibimbap",
-        "desc": "Beef in Korean bulgogi sauce over steamed basmati rice & fried eggs",
-        "sides": ["Spicy Chili Zucchini", "Sweet Pickled Vegetables"]
+        "title": "BBQ Ribs & Chicken",
+        "desc": "With house BBQ sauce",
+        "sides": ["Mac & Cheese", "Simmered Greens", "Texas Toast"]
       }
     },
     {
       "day": "Thursday",
-      "date": "2026-11-19",
+      "date": "2026-12-03",
       "lunch": {
-        "title": "Pesto Chicken Ciabatta",
-        "desc": "Springer Mountain chicken breast, red onions, arugula & pesto mayo",
-        "sides": ["Seasoned Chips & Oranges"]
+        "title": "Brown Rice Power Bowl",
+        "desc": "Grilled chicken, tomatoes, cucumbers, carrots, boiled eggs, chickpeas, spinach & sweet potatoes over brown rice w/ green power dressing",
+        "sides": []
       },
       "dinner": {
-        "title": "Spicy Sausage & Red Pepper Pasta",
-        "desc": "Tri-color rotini pasta, spicy tomato sauce w/ Italian sausage, chicken, grape tomatoes & spinach",
-        "sides": ["Sautéed Green Beans & Carrots", "Garlic Toast"]
+        "title": "Chicken Parmesan",
+        "desc": "Baked panko-breaded cutlets w/ marinara sauce & mozzarella",
+        "sides": ["Herb Tossed Pasta", "Roasted Vegetables", "Bread Sticks"]
       }
     },
     {
       "day": "Friday",
-      "date": "2026-11-20",
+      "date": "2026-12-04",
       "lunch": {
-        "title": "Breakfast Burritos",
-        "desc": "House-ground chorizo, shredded potatoes, scrambled eggs, cheese & black beans",
-        "sides": ["Sliced Fruit"]
+        "title": "Sausage, Egg & Cheese \"McMuffins\"",
+        "desc": "Sausage, egg & cheese breakfast sandwiches",
+        "sides": ["Hash Browns & Fresh Fruit"]
       },
       "dinner": null
     }
