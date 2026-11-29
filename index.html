@@ -203,6 +203,17 @@
   .hist-item small{color:var(--muted);white-space:nowrap}
   .hist-empty{text-align:center;color:var(--muted);padding:34px 10px;font-size:14px;line-height:1.5}
 
+  .soon{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:30px 22px 26px;text-align:center;margin-top:8px}
+  .soon-ic{width:60px;height:60px;border-radius:18px;margin:0 auto 14px;display:grid;place-items:center;background:var(--gold-bg);color:var(--accent-ink)}
+  .soon-ic svg{width:30px;height:30px}
+  .soon-tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#002240;background:var(--gold);padding:4px 10px;border-radius:999px}
+  .soon h3{font-family:var(--display);font-size:22px;font-weight:800;letter-spacing:-.4px;margin:12px 0 8px}
+  .soon p{color:var(--ink-2);font-size:14.5px;line-height:1.5;margin:0 auto;max-width:340px}
+  .soon .soon-note{color:var(--muted);font-size:13px;margin-top:12px}
+  .soon-btn{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:13px 20px;font-size:15px;text-decoration:none;box-shadow:var(--shadow)}
+  .soon-btn svg{width:17px;height:17px}
+  .soon .soon-fine{color:var(--muted);font-size:12px;margin-top:12px}
+
   /* ---------- Tabs ---------- */
   nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-template-columns:repeat(4,1fr);
     padding:6px 8px calc(6px + var(--safe-b));background:var(--nav-bg);border-top:1px solid var(--line);
@@ -318,6 +329,19 @@
   <!-- LATE PLATES -->
   <section class="view" id="view-late">
     <h2 class="section">Late Plates</h2>
+    <div class="soon" id="lateSoon" hidden>
+      <div class="soon-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></div>
+      <span class="soon-tag">Coming soon</span>
+      <h3>Late plates are almost ready</h3>
+      <p>Soon you’ll be able to request late plates, and set your every-week PERM meals, right here. Your name will go straight onto the chapter’s late-plate sheet.</p>
+      <p class="soon-note">Until then, add your name to the chapter’s late-plate sheet. Lunch closes at 11 AM, dinner at 5 PM.</p>
+      <a class="btn soon-btn" href="https://docs.google.com/spreadsheets/d/18Etkt135wlANUs044YhDfOcD9kAc06Im68Ma6iHO8rQ/edit" target="_blank" rel="noopener">
+        Open the late-plate sheet
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+      </a>
+      <p class="soon-fine">Remember: add “PERM” after your name to keep it every week, and don’t overwrite anyone.</p>
+    </div>
+    <div id="lateReal">
     <p class="lead">Can’t make a meal? Pick the ones you need saved. Requests close when each meal starts: lunch (11:00–12:30) by <b>11:00 AM</b>, dinner (5:00–6:30) by <b>5:00 PM</b>.</p>
     <div class="lp-name">
       <label for="lpName">YOUR NAME (goes on the plate)</label>
@@ -326,6 +350,7 @@
     </div>
     <div id="lateList"></div>
     <div class="lp-submit"><button class="btn" id="lpBtn" disabled onclick="submitLate()">Select meals above</button></div>
+    </div>
   </section>
 
   <!-- SUGGESTIONS -->
@@ -423,7 +448,8 @@ const CONFIG = {
   // Paste your Google Apps Script web-app URL here to collect responses from everyone in one Google Sheet.
   // Leave empty to run in demo mode (responses stay on this phone only).
   BACKEND_URL: "https://script.google.com/macros/s/AKfycbze1B8XOlsNjwLF_6cZ-RCnAHpVfbXpZk09fvzMeTkeeYCvqpwYbbmumYttkq-rmnjl/exec",
-  MENU_URL: "menu.json"        // replaced every Sunday with the new week's menu
+  MENU_URL: "menu.json",       // replaced every Sunday with the new week's menu
+  LATE_PLATES_OPEN: false      // false = Late Plates tab shows "Coming soon"; set to true to turn requests on
 };
 
 /* ===================== STATE ===================== */
@@ -607,6 +633,9 @@ async function submitRating(date, meal){
 const myLate = () => local.get("sigep_my_late", {});    // mealKey -> true
 const lateSel = new Set();
 function renderLate(){
+  const open = !!CONFIG.LATE_PLATES_OPEN;
+  $("#lateSoon").hidden = open; $("#lateReal").hidden = !open;
+  if (!open) return;
   const mine = myLate();
   $("#lpName").value = $("#lpName").value || myName();
   $("#lateList").innerHTML = MENU.days.map(d => {
