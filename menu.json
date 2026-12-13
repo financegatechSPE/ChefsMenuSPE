@@ -1,73 +1,77 @@
 {
-  "week": 16,
+  "week": 17,
   "term": "Fall 2026",
-  "weekOf": "2026-12-07",
+  "weekOf": "2026-12-14",
   "days": [
     {
       "day": "Monday",
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "lunch": {
-        "title": "Wings",
-        "desc": "Chef's selection of wings, served w/ ranch",
-        "sides": ["Fries & Fresh Vegetables"]
+        "title": "Grilled Chicken Ciabattas",
+        "desc": "Sliced chicken breast, roasted red pepper mayo, cheese & spinach",
+        "sides": [
+          "Seasoned Kettle Chips"
+        ]
       },
       "dinner": {
-        "title": "Blackened Shrimp Alfredo & Chicken Alfredo",
-        "desc": "Blackened grilled shrimp tossed w/ Alfredo sauce, spinach & pasta",
-        "sides": ["Green Beans", "Garlic Bread"]
+        "title": "Jerk Chicken",
+        "desc": "With mac n cheese, plantains & rolls",
+        "sides": []
       }
     },
     {
       "day": "Tuesday",
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "lunch": {
-        "title": "SW Chicken Salads",
-        "desc": "Grilled chicken, chopped romaine lettuce, crunchy tortilla strips w/ corn & black bean salad",
-        "sides": ["Jalapeño Ranch Dressing"]
+        "title": "Taco Tuesday",
+        "desc": "Beef, lettuce, cheese & sour cream",
+        "sides": [
+          "Chips & Salsa"
+        ]
       },
       "dinner": {
-        "title": "Burgers",
-        "desc": "½ lb double smash burgers w/ cheese, lettuce, pickles & Chef's house burger sauce",
-        "sides": ["Cajun Seasoned Fries", "Ice Cream"]
+        "title": "Pulled Pork Sandwiches",
+        "desc": "With coleslaw & pickles",
+        "sides": [
+          "Potato Salad",
+          "Cornbread"
+        ]
       }
     },
     {
       "day": "Wednesday",
-      "date": "2026-12-09",
+      "date": "2026-12-16",
       "lunch": {
-        "title": "Turkey Chili",
-        "desc": "Lean ground turkey, tomatoes, beans & spices simmered to perfection",
-        "sides": ["Sour Cream, Cheese, Fritos & Scallions"]
+        "title": "TBA",
+        "desc": "Lunch to be announced by Chef's Menu",
+        "sides": []
       },
       "dinner": {
-        "title": "Chicken & Broccoli",
-        "desc": "Grilled chicken & roasted broccoli tossed in a soy ginger glaze",
-        "sides": ["Steamed White Rice", "Stir Fry Vegetables"]
+        "title": "Pasta Bar",
+        "desc": "Build-your-own pasta",
+        "sides": [
+          "Caesar Salad",
+          "Garlic Toast"
+        ]
       }
     },
     {
       "day": "Thursday",
-      "date": "2026-12-10",
+      "date": "2026-12-17",
       "lunch": {
-        "title": "Italian Subs",
-        "desc": "Sliced ham, salami & pepperoni w/ lettuce, onions, cheese & vinaigrette",
-        "sides": ["Cheez-Its & Fruit"]
+        "title": "TBA",
+        "desc": "Lunch to be announced by Chef's Menu",
+        "sides": []
       },
       "dinner": {
-        "title": "Fajitas al Pastor",
-        "desc": "Shredded chili-braised pork w/ pineapple, diced onion & cilantro",
-        "sides": ["Soft Tortillas", "Refried Beans & Yellow Rice"]
+        "title": "Thursday Dinner: Sign-up Only",
+        "desc": "Only for brothers who sign up. If you'll be here Thursday night, sign up using the form.",
+        "sides": [],
+        "link": {
+          "label": "Sign up for Thursday dinner",
+          "url": "https://forms.gle/hfsfy9YvM9p4UxP39"
+        }
       }
-    },
-    {
-      "day": "Friday",
-      "date": "2026-12-11",
-      "lunch": {
-        "title": "French Toast Brunch",
-        "desc": "Hand-dipped cinnamon French toast w/ powdered sugar & warm syrup",
-        "sides": ["Breakfast Potatoes", "Scrambled Eggs"]
-      },
-      "dinner": null
     }
   ]
 }

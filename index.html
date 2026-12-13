@@ -150,6 +150,10 @@
   .bigmeal h3{font-family:var(--display);font-size:26px;font-weight:800;margin:10px 0 6px;line-height:1.12;letter-spacing:-.6px}
   .bigmeal .desc{color:var(--ink-2);font-size:15px;line-height:1.45;margin:0}
   .sides{margin:11px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+  .meal-link{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:11px 16px;border-radius:12px;font-weight:800;font-size:14.5px;
+    text-decoration:none;background:var(--accent);color:var(--on-accent);box-shadow:var(--shadow)}
+  .meal-link svg{width:15px;height:15px}
+  .meal-link.sm{margin-top:9px;padding:7px 12px;font-size:13px;border-radius:10px;box-shadow:none}
   .sides li{font-size:12.5px;background:var(--gold-bg);color:var(--gold-ink);padding:5px 10px;border-radius:999px}
   .rate{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line)}
   .rate .q{font-weight:700;font-size:14px;margin-bottom:8px;display:flex;justify-content:space-between}
@@ -542,10 +546,16 @@ function show(view){
 document.querySelectorAll("nav.tabs button").forEach(b=>b.addEventListener("click",()=>show(b.dataset.view)));
 
 /* ===================== WEEK VIEW ===================== */
+// Optional per-meal button, e.g. "link": {"label":"Sign up","url":"https://..."} in menu.json
+function mealLink(m, cls){
+  const l = m && m.link; if (!l || !/^https:\/\//.test(l.url||"")) return "";
+  return `<a class="meal-link ${cls||""}" href="${esc(l.url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(l.label||"Open link")}
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>`;
+}
 function mealCell(label, m){
   if(!m) return `<div class="meal none"><div class="lbl">${label}</div><div class="t">No ${label.toLowerCase()} served</div></div>`;
   const sides = m.sides && m.sides.length ? ` · ${m.sides.map(esc).join(" · ")}` : "";
-  return `<div class="meal"><div class="lbl">${label}</div><div class="t">${esc(m.title)}</div><div class="d">${esc(m.desc)}${sides}</div></div>`;
+  return `<div class="meal"><div class="lbl">${label}</div><div class="t">${esc(m.title)}</div><div class="d">${esc(m.desc)}${sides}</div>${mealLink(m,"sm")}</div>`;
 }
 function renderWeek(){
   const t = todayISO();
@@ -606,6 +616,7 @@ function mealBlock(d, meal){
       <h3>${esc(m.title)}</h3>
       <p class="desc">${esc(m.desc)}</p>
       ${m.sides && m.sides.length ? `<ul class="sides">${m.sides.map(s=>`<li>${esc(s)}</li>`).join("")}</ul>` : ""}
+      ${mealLink(m)}
       ${rateHTML}
     </div>`;
 }
